@@ -188,6 +188,7 @@ Preventing orphaned records.
 Foreign keys are enabled using:
 
 db.run("PRAGMA foreign_keys = ON");
+
 🔹 4. AI Integration Layer — Google Gemini API
 
 StudyBuddy integrates external AI summarization using
@@ -215,6 +216,7 @@ Example API Response
   "noteId": 3,
   "summary": "• Key concept 1\n• Key concept 2\n• Key concept 3"
 }
+
 3️⃣ Request Lifecycle Example
 Example: Creating and Summarizing a Note
 
